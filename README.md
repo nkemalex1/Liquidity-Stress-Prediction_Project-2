@@ -80,7 +80,7 @@ Recall improved from 0.11 to 0.34 - the model now catches 3x more stressed custo
 4. Make sure `train.csv` is in the same folder
 
 ## Files
-- `Project_2_Liquidity_Stress.ipynb` - Full notebook with EDA, Feature Engineering, Models, Results
+- `Liquidity_Stress_Project2.ipynb` - Full notebook with EDA, Feature Engineering, Models, Results
 - `README.md` - Project summary
 
 ## Tools Used
